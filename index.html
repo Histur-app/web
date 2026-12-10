@@ -346,6 +346,7 @@
     <script>
         // --- DATA ---
         let allRoutesData = [];
+        let allRegionsData = [];
         let filteredRoutes = [];
 
         const translations = {
@@ -371,6 +372,7 @@
                 footerContact: "Contacto",
                 footerText: "© 2026 Histur. Todos los derechos reservados.",
                 loadMore: "Cargar más rutas",
+                allRegions: "Todas",
                 searchPlaceholder: "Buscar ciudad...",
                 viewFullRoute: "Ver detalles de la ruta",
                 touristRoute: "Ruta Turística",
@@ -401,6 +403,7 @@
                 footerContact: "Contact",
                 footerText: "© 2026 Histur. All rights reserved.",
                 loadMore: "Load more routes",
+                allRegions: "All",
                 searchPlaceholder: "Search city...",
                 viewFullRoute: "View route details",
                 touristRoute: "Tourist Route",
@@ -435,6 +438,7 @@
                 footerContact: "Contacte",
                 footerText: "© 2026 Histur. Tots els drets reservats.",
                 loadMore: "Carregar més rutes",
+                allRegions: "Totes",
                 searchPlaceholder: "Cercar ciutat...",
                 viewFullRoute: "Veure detalls de la ruta",
                 touristRoute: "Ruta Turística",
@@ -446,28 +450,28 @@
             de: {
                  navCta: "App laden", heroTitle: "Die Geschichte der Stadt spricht zu Ihnen", heroSubtitle: "Ihr persönlicher Reiseführer.", heroCtaRoutes: "Routen ansehen", heroCtaDownload: "App herunterladen",
                  featTitle: "Warum Histur?", feat1T: "Präzise GPS-Routen", feat1D: "Navigieren Sie Punkt für Punkt.", feat2T: "Premium-Audioguides", feat2D: "Professionelle Erzählungen.", feat3T: "Historische Karten", feat3D: "Reisen Sie in die Vergangenheit.", feat4T: "Kein Roaming", feat4D: "Offline nutzen.",
-                 routesTitle: "Verfügbare Routen", routesSubtitle: "Entdecken Sie Spanien.", stopsLabel: "Highlights:", seeMore: "Alle sehen", seeLess: "Weniger sehen", dlTitle: "Starten Sie heute", dlSubtitle: "Für iOS und Android.", footerPrivacy: "Datenschutz", footerContact: "Kontakt", footerText: "© 2026 Histur.", loadMore: "Mehr laden", searchPlaceholder: "Stadt suchen...",
+                 routesTitle: "Verfügbare Routen", routesSubtitle: "Entdecken Sie Spanien.", stopsLabel: "Highlights:", seeMore: "Alle sehen", seeLess: "Weniger sehen", dlTitle: "Starten Sie heute", dlSubtitle: "Für iOS und Android.", footerPrivacy: "Datenschutz", footerContact: "Kontakt", footerText: "© 2026 Histur.", loadMore: "Mehr laden", allRegions: "Alle", searchPlaceholder: "Stadt suchen...",
                  viewFullRoute: "Routendetails ansehen", touristRoute: "Touristische Route", itinerary: "Reiseplan", mapTitle: "Routenkarte", btnClose: "Schließen",
                  genericDesc: "Erkunden Sie die berühmtesten Ecken der Stadt mit unserem Premium-Audioguide. Ein immersives Erlebnis, um Geschichte in Ihrem eigenen Tempo zu lernen."
             },
             fr: {
                  navCta: "Télécharger", heroTitle: "L'histoire de la ville vous parle", heroSubtitle: "Votre guide personnel.", heroCtaRoutes: "Voir les routes", heroCtaDownload: "Télécharger",
                  featTitle: "Pourquoi Histur ?", feat1T: "GPS Précis", feat1D: "Naviguez sans vous perdre.", feat2T: "Audioguides", feat2D: "Narrations professionnelles.", feat3T: "Cartes Historiques", feat3D: "Voyagez dans le passé.", feat4T: "Hors ligne", feat4D: "Idéal pour les voyageurs.",
-                 routesTitle: "Nos Routes", routesSubtitle: "Explorez l'Espagne.", stopsLabel: "Points forts:", seeMore: "Voir tout", seeLess: "Voir moins", dlTitle: "Commencez aujourd'hui", dlSubtitle: "Pour iOS et Android.", footerPrivacy: "Confidentialité", footerContact: "Contact", footerText: "© 2026 Histur.", loadMore: "Charger plus", searchPlaceholder: "Rechercher...",
+                 routesTitle: "Nos Routes", routesSubtitle: "Explorez l'Espagne.", stopsLabel: "Points forts:", seeMore: "Voir tout", seeLess: "Voir moins", dlTitle: "Commencez aujourd'hui", dlSubtitle: "Pour iOS et Android.", footerPrivacy: "Confidentialité", footerContact: "Contact", footerText: "© 2026 Histur.", loadMore: "Charger plus", allRegions: "Toutes", searchPlaceholder: "Rechercher...",
                  viewFullRoute: "Voir les détails", touristRoute: "Route Touristique", itinerary: "Itinéraire Complet", mapTitle: "Carte de l'Itinéraire", btnClose: "Fermer",
                  genericDesc: "Explorez les coins les plus emblématiques de la ville avec notre audioguide premium. Une expérience immersive pour apprendre l'histoire à votre rythme."
             },
             pt: {
                  navCta: "Baixar", heroTitle: "A história fala com você", heroSubtitle: "Seu guia pessoal.", heroCtaRoutes: "Ver Rotas", heroCtaDownload: "Baixar",
                  featTitle: "Por que Histur?", feat1T: "GPS Preciso", feat1D: "Navegue sem se perder.", feat2T: "Audioguias", feat2D: "Narrações profissionais.", feat3T: "Mapas Históricos", feat3D: "Viaje ao passado.", feat4T: "Offline", feat4D: "Ideal para viajantes.",
-                 routesTitle: "Rotas Disponíveis", routesSubtitle: "Explore a Espanha.", stopsLabel: "Destaques:", seeMore: "Ver todas", seeLess: "Ver menos", dlTitle: "Comece hoje", dlSubtitle: "Para iOS e Android.", footerPrivacy: "Privacidade", footerContact: "Contato", footerText: "© 2026 Histur.", loadMore: "Carregar mais", searchPlaceholder: "Pesquisar...",
+                 routesTitle: "Rotas Disponíveis", routesSubtitle: "Explore a Espanha.", stopsLabel: "Destaques:", seeMore: "Ver todas", seeLess: "Ver menos", dlTitle: "Comece hoje", dlSubtitle: "Para iOS e Android.", footerPrivacy: "Privacidade", footerContact: "Contato", footerText: "© 2026 Histur.", loadMore: "Carregar mais", allRegions: "Todas", searchPlaceholder: "Pesquisar...",
                  viewFullRoute: "Ver detalhes da rota", touristRoute: "Rota Turística", itinerary: "Itinerário Completo", mapTitle: "Mapa da Rota", btnClose: "Fechar",
                  genericDesc: "Explore os cantos mais emblemáticos da cidade com nosso audioguia premium. Uma experiência imersiva para aprender história no seu próprio ritmo."
             },
             it: {
                  navCta: "Scarica", heroTitle: "La storia ti parla", heroSubtitle: "La tua guida personale.", heroCtaRoutes: "Vedi Percorsi", heroCtaDownload: "Scarica",
                  featTitle: "Perché Histur?", feat1T: "GPS Preciso", feat1D: "Naviga senza perderti.", feat2T: "Audioguide", feat2D: "Narrazioni professionali.", feat3T: "Mappe Storiche", feat3D: "Viaggia nel passato.", feat4T: "Offline", feat4D: "Ideale per viaggiatori.",
-                 routesTitle: "I Nostri Percorsi", routesSubtitle: "Esplora la Spagna.", stopsLabel: "Punti salienti:", seeMore: "Vedi tutte", seeLess: "Vedi meno", dlTitle: "Inizia oggi", dlSubtitle: "Per iOS e Android.", footerPrivacy: "Privacy", footerContact: "Contatto", footerText: "© 2026 Histur.", loadMore: "Carica altri", searchPlaceholder: "Cerca...",
+                 routesTitle: "I Nostri Percorsi", routesSubtitle: "Esplora la Spagna.", stopsLabel: "Punti salienti:", seeMore: "Vedi tutte", seeLess: "Vedi meno", dlTitle: "Inizia oggi", dlSubtitle: "Per iOS e Android.", footerPrivacy: "Privacy", footerContact: "Contatto", footerText: "© 2026 Histur.", loadMore: "Carica altri", allRegions: "Tutte", searchPlaceholder: "Cerca...",
                  viewFullRoute: "Vedi dettagli percorso", touristRoute: "Percorso Turistico", itinerary: "Itinerario Completo", mapTitle: "Mappa del Percorso", btnClose: "Chiudere",
                  genericDesc: "Esplora gli angoli più iconici della città con la nostra audioguida premium. Un'esperienza coinvolgente per imparare la storia al tuo ritmo."
             }
@@ -488,6 +492,22 @@
         let currentFilter = 'all';
         let searchTerm = '';
 
+        function getLocalizedCity(route, lang = currentLang) {
+            if (!route || !route.city) return '';
+            if (typeof route.city === 'string') return route.city;
+            return route.city[lang] || route.city['es'] || Object.values(route.city)[0] || '';
+        }
+
+        function getLocalizedRegion(regionId, lang = currentLang) {
+            if (!regionId) return '';
+            const regionObj = allRegionsData.find(r => (typeof r === 'string' ? r === regionId : r.id === regionId));
+            if (!regionObj || typeof regionObj === 'string') return regionId;
+            if (regionObj.name && typeof regionObj.name === 'object') {
+                return regionObj.name[lang] || regionObj.name['es'] || regionId;
+            }
+            return regionObj[lang] || regionObj['es'] || regionId;
+        }
+
         // --- FUNCTIONS ---
         
         async function initApp() {
@@ -499,10 +519,10 @@
                 ]);
 
                 allRoutesData = await routesRes.json();
-                const regionsData = await regionsRes.json();
+                allRegionsData = await regionsRes.json();
 
                 filteredRoutes = [...allRoutesData];
-                renderFilters(regionsData);
+                renderFilters(allRegionsData);
                 renderRoutes();
             } catch (error) {
                 console.error('Error fetching data:', error);
@@ -523,12 +543,15 @@
             container.innerHTML = '';
 
             // Add 'Todas' button first
-            const allBtn = createFilterButton('all', 'Todas');
+            const allLabel = (translations[currentLang] && translations[currentLang].allRegions) || 'Todas';
+            const allBtn = createFilterButton('all', allLabel);
             container.appendChild(allBtn);
 
             // Add dynamic regions
             regions.forEach(region => {
-                const btn = createFilterButton(region, region);
+                const regionId = typeof region === 'string' ? region : region.id;
+                const regionLabel = getLocalizedRegion(regionId);
+                const btn = createFilterButton(regionId, regionLabel);
                 container.appendChild(btn);
             });
             
@@ -593,6 +616,7 @@
             document.getElementById('current-lang-flag').src = flags[lang];
             document.getElementById('current-lang-flag').alt = lang.toUpperCase();
 
+            if(allRegionsData.length > 0) renderFilters(allRegionsData);
             if(allRoutesData.length > 0) renderRoutes();
         }
 
@@ -605,9 +629,12 @@
         function applyFilters() {
             if (allRoutesData.length === 0) return;
             
+            const term = searchTerm.toLowerCase();
             filteredRoutes = allRoutesData.filter(route => {
                 const matchesRegion = currentFilter === 'all' || route.region === currentFilter;
-                const matchesSearch = route.city.toLowerCase().includes(searchTerm.toLowerCase());
+                const matchesSearch = typeof route.city === 'string'
+                    ? route.city.toLowerCase().includes(term)
+                    : Object.values(route.city).some(name => name.toLowerCase().includes(term));
                 return matchesRegion && matchesSearch;
             });
             visibleRoutes = 8;
@@ -623,8 +650,11 @@
             const route = allRoutesData.find(r => r.id === routeId);
             if(!route) return;
 
-            document.getElementById('modal-city').innerText = route.city;
-            document.getElementById('modal-region').innerText = route.region;
+            const cityName = getLocalizedCity(route);
+            const regionName = getLocalizedRegion(route.region);
+
+            document.getElementById('modal-city').innerText = cityName;
+            document.getElementById('modal-region').innerText = regionName;
             document.getElementById('modal-portada').src = route.portada;
             document.getElementById('modal-duration').innerText = route.duration;
             
@@ -646,10 +676,7 @@
             
             // Map Logic
             const mapContainer = document.getElementById('modal-map-wrapper');
-            // Normalize city name: remove accents, lower case, replace spaces if any
-            const normalizedCity = route.city.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, '_');
-           
-            mapContainer.innerHTML = `<img src="${route.mapa}" alt="Mapa de ${route.city}" class="w-full h-full object-cover">`;
+            mapContainer.innerHTML = `<img src="${route.mapa}" alt="Mapa de ${cityName}" class="w-full h-full object-cover">`;
 
             // Render Stops
             localizedStops.forEach((stop, index) => {
@@ -698,6 +725,7 @@
                 card.onclick = () => openModal(route.id);
 
                 const t = translations[currentLang];
+                const cityName = getLocalizedCity(route);
                 const localizedStops = route.stops[currentLang] || route.stops['es'];
                 
                 // Filter highlights for card view
@@ -713,10 +741,10 @@
 
                 card.innerHTML = `
                     <div class="relative h-44 overflow-hidden">
-                        <img src="${route.portada}" alt="${route.city}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <img src="${route.portada}" alt="${cityName}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                         <div class="absolute inset-0 bg-gradient-to-t from-histur-dark/90 to-transparent"></div>
                         <div class="absolute bottom-3 left-3 text-white bg-black/30 px-2 py-1 rounded-full backdrop-blur-sm">
-                            <h3 class="text-xl font-bold serif">${route.city}</h3>
+                            <h3 class="text-xl font-bold serif">${cityName}</h3>
                         </div>
                          <div class="absolute top-3 right-3 flex items-center gap-1 text-xs font-bold text-white bg-black/40 px-2 py-1 rounded-full backdrop-blur-md border border-white/20">
                             <i data-lucide="clock" class="w-3 h-3"></i> ${route.duration}

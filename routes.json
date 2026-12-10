@@ -1,8 +1,16 @@
 [
   {
     "id": "madrid",
-    "city": "Madrid",
-    "region": "Madrid",
+    "city": {
+      "es": "Madrid",
+      "ca": "Madrid",
+      "en": "Madrid",
+      "de": "Madrid",
+      "fr": "Madrid",
+      "pt": "Madrid",
+      "it": "Madrid"
+    },
+    "region": "madrid",
     "duration": "3h",
     "languages": ["es", "en", "de", "fr", "pt", "it"],
     "portada": "./portadas/madrid_principal.webp",
@@ -26,8 +34,16 @@
   },
   {
     "id": "barcelona",
-    "city": "Barcelona",
-    "region": "Cataluña",
+    "city": {
+      "es": "Barcelona",
+      "ca": "Barcelona",
+      "en": "Barcelona",
+      "de": "Barcelona",
+      "fr": "Barcelone",
+      "pt": "Barcelona",
+      "it": "Barcellona"
+    },
+    "region": "cataluna",
     "duration": "3h",
     "languages": ["es", "ca", "en", "de", "fr", "pt", "it"],
     "portada": "./portadas/barcelona_principal.webp",
@@ -53,8 +69,16 @@
   },
   {
     "id": "alcala",
-    "city": "Alcalá de Henares",
-    "region": "Madrid",
+    "city": {
+      "es": "Alcalá de Henares",
+      "ca": "Alcalá de Henares",
+      "en": "Alcalá de Henares",
+      "de": "Alcalá de Henares",
+      "fr": "Alcalá de Henares",
+      "pt": "Alcalá de Henares",
+      "it": "Alcalá de Henares"
+    },
+    "region": "madrid",
     "duration": "2.5h",
     "languages": ["es", "en", "de", "fr", "pt", "it"],
     "portada": "./portadas/alcala_principal.webp",
@@ -78,8 +102,16 @@
   },
   {
     "id": "toledo",
-    "city": "Toledo",
-    "region": "Castilla la Mancha",
+    "city": {
+      "es": "Toledo",
+      "ca": "Toledo",
+      "en": "Toledo",
+      "de": "Toledo",
+      "fr": "Tolède",
+      "pt": "Toledo",
+      "it": "Toledo"
+    },
+    "region": "castilla_la_mancha",
     "duration": "3h",
     "languages": ["es", "en", "de", "fr", "pt", "it"],
     "portada": "./portadas/toledo_principal.webp",
@@ -103,8 +135,16 @@
   },
   {
     "id": "segovia",
-    "city": "Segovia",
-    "region": "Castilla y León",
+    "city": {
+      "es": "Segovia",
+      "ca": "Segòvia",
+      "en": "Segovia",
+      "de": "Segovia",
+      "fr": "Ségovie",
+      "pt": "Segóvia",
+      "it": "Segovia"
+    },
+    "region": "castilla_y_leon",
     "duration": "2.5h",
     "languages": ["es", "en", "de", "fr", "pt", "it"],
     "portada": "./portadas/segovia_principal.webp",
@@ -128,8 +168,16 @@
   },
   {
     "id": "avila",
-    "city": "Ávila",
-    "region": "Castilla y León",
+    "city": {
+      "es": "Ávila",
+      "ca": "Àvila",
+      "en": "Ávila",
+      "de": "Ávila",
+      "fr": "Ávila",
+      "pt": "Ávila",
+      "it": "Ávila"
+    },
+    "region": "castilla_y_leon",
     "duration": "2.5h",
     "languages": ["es", "en", "de", "fr", "pt", "it"],
     "portada": "./portadas/avila_principal.webp",
@@ -153,8 +201,16 @@
   },
   {
     "id": "sevilla",
-    "city": "Sevilla",
-    "region": "Andalucía",
+    "city": {
+      "es": "Sevilla",
+      "ca": "Sevilla",
+      "en": "Seville",
+      "de": "Sevilla",
+      "fr": "Séville",
+      "pt": "Sevilha",
+      "it": "Siviglia"
+    },
+    "region": "andalucia",
     "duration": "3h",
     "languages": ["es", "en", "de", "fr", "pt", "it"],
     "portada": "./portadas/sevilla_principal.webp",
@@ -178,8 +234,16 @@
   },
   {
     "id": "cordoba",
-    "city": "Córdoba",
-    "region": "Andalucía",
+    "city": {
+      "es": "Córdoba",
+      "ca": "Còrdova",
+      "en": "Córdoba",
+      "de": "Córdoba",
+      "fr": "Cordoue",
+      "pt": "Córdova",
+      "it": "Cordova"
+    },
+    "region": "andalucia",
     "duration": "2.5h",
     "languages": ["es", "en", "de", "fr", "pt", "it"],
     "portada": "./portadas/cordoba_principal.webp",
@@ -203,8 +267,16 @@
   },
   {
     "id": "valencia",
-    "city": "Valencia",
-    "region": "Comunidad Valenciana",
+    "city": {
+      "es": "Valencia",
+      "ca": "València",
+      "en": "Valencia",
+      "de": "Valencia",
+      "fr": "Valence",
+      "pt": "Valência",
+      "it": "Valencia"
+    },
+    "region": "comunidad_valenciana",
     "duration": "2.5h",
     "languages": ["es", "en", "de", "fr", "it"],
     "portada": "./portadas/valencia_principal.webp",

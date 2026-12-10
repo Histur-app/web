@@ -1,8 +1,74 @@
 [
-  "Madrid",
-  "Cataluña",
-  "Andalucía",
-  "Castilla la Mancha",
-  "Castilla y León",
-  "Comunidad Valenciana"
+  {
+    "id": "madrid",
+    "name": {
+      "es": "Madrid",
+      "ca": "Madrid",
+      "en": "Madrid",
+      "de": "Madrid",
+      "fr": "Madrid",
+      "pt": "Madrid",
+      "it": "Madrid"
+    }
+  },
+  {
+    "id": "cataluna",
+    "name": {
+      "es": "Cataluña",
+      "ca": "Catalunya",
+      "en": "Catalonia",
+      "de": "Katalonien",
+      "fr": "Catalogne",
+      "pt": "Catalunha",
+      "it": "Catalogna"
+    }
+  },
+  {
+    "id": "andalucia",
+    "name": {
+      "es": "Andalucía",
+      "ca": "Andalusia",
+      "en": "Andalusia",
+      "de": "Andalusien",
+      "fr": "Andalousie",
+      "pt": "Andaluzia",
+      "it": "Andalusia"
+    }
+  },
+  {
+    "id": "castilla_la_mancha",
+    "name": {
+      "es": "Castilla la Mancha",
+      "ca": "Castella-la Manxa",
+      "en": "Castilla-La Mancha",
+      "de": "Kastilien-La Mancha",
+      "fr": "Castille-La Manche",
+      "pt": "Castela-La Mancha",
+      "it": "Castiglia-La Mancia"
+    }
+  },
+  {
+    "id": "castilla_y_leon",
+    "name": {
+      "es": "Castilla y León",
+      "ca": "Castella i Lleó",
+      "en": "Castile and León",
+      "de": "Kastilien und León",
+      "fr": "Castille-et-León",
+      "pt": "Castela e Leão",
+      "it": "Castiglia e León"
+    }
+  },
+  {
+    "id": "comunidad_valenciana",
+    "name": {
+      "es": "Comunidad Valenciana",
+      "ca": "Comunitat Valenciana",
+      "en": "Valencian Community",
+      "de": "Valencianische Gemeinschaft",
+      "fr": "Communauté valencienne",
+      "pt": "Comunidade Valenciana",
+      "it": "Comunità Valenciana"
+    }
+  }
 ]
